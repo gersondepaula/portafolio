@@ -1,0 +1,1 @@
+Abra index.html para visualizar el sitio. Para publicar en GitHub Pages, suba index.html, retrato.png y CV_Gerson_De_Paula.pdf a la raíz del repositorio y active Pages. Revise las credenciales y el correo antes de publicar. El QR se añadirá cuando exista una URL pública definitiva.
